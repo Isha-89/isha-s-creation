@@ -1,0 +1,184 @@
+{
+  "cakes": [
+    {
+      "id": 1,
+      "name": "Chocolate Truffle",
+      "description": "Rich chocolate cake with creamy truffle frosting.",
+      "price": 20.99,
+      "image": "/images/chocolate_truffle.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 2,
+      "name": "Red Velvet",
+      "description": "Classic red velvet cake with cream cheese frosting.",
+      "price": 18.99,
+      "image": "/images/red_velvet.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 3,
+      "name": "Vanilla Dream",
+      "description": "Light vanilla sponge with whipped cream.",
+      "price": 15.99,
+      "image": "/images/vanilla_dream.jpg",
+      "inStock": false,
+      "city": "Mumbai"
+    },
+    {
+      "id": 4,
+      "name": "Black Forest",
+      "description": "Chocolate cake layered with cherries and whipped cream.",
+      "price": 22.50,
+      "image": "/images/black_forest.jpg",
+      "inStock": true,
+      "city": "Mumbai"
+    },
+    {
+      "id": 5,
+      "name": "Lemon Drizzle",
+      "description": "Tangy lemon cake with a sweet glaze.",
+      "price": 16.50,
+      "image": "/images/lemon_drizzle.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 6,
+      "name": "Carrot Cake",
+      "description": "Moist carrot cake with walnuts and cream cheese frosting.",
+      "price": 17.99,
+      "image": "/images/carrot_cake.jpg",
+      "inStock": true,
+      "city": "Bangalore"
+    },
+    {
+      "id": 7,
+      "name": "Coffee Walnut",
+      "description": "Coffee-flavored cake with crunchy walnuts.",
+      "price": 19.00,
+      "image": "/images/coffee_walnut.jpg",
+      "inStock": false,
+      "city": "Bangalore"
+    },
+    {
+      "id": 8,
+      "name": "Pineapple Upside Down",
+      "description": "Classic pineapple upside down cake.",
+      "price": 18.50,
+      "image": "/images/pineapple_upside_down.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 9,
+      "name": "Strawberry Shortcake",
+      "description": "Light sponge cake with fresh strawberries and cream.",
+      "price": 21.00,
+      "image": "/images/strawberry_shortcake.jpg",
+      "inStock": true,
+      "city": "Mumbai"
+    },
+    {
+      "id": 10,
+      "name": "Mango Mousse",
+      "description": "Soft cake with mango mousse layers.",
+      "price": 20.00,
+      "image": "/images/mango_mousse.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 11,
+      "name": "Blueberry Cheesecake",
+      "description": "Creamy cheesecake with blueberry topping.",
+      "price": 23.00,
+      "image": "/images/blueberry_cheesecake.jpg",
+      "inStock": true,
+      "city": "Bangalore"
+    },
+    {
+      "id": 12,
+      "name": "Tiramisu",
+      "description": "Coffee-flavored Italian dessert cake.",
+      "price": 24.50,
+      "image": "/images/tiramisu.jpg",
+      "inStock": false,
+      "city": "Delhi"
+    },
+    {
+      "id": 13,
+      "name": "Opera Cake",
+      "description": "French cake with layers of almond sponge, coffee, and chocolate.",
+      "price": 25.00,
+      "image": "/images/opera_cake.jpg",
+      "inStock": true,
+      "city": "Mumbai"
+    },
+    {
+      "id": 14,
+      "name": "Funfetti",
+      "description": "Vanilla cake with colorful sprinkles.",
+      "price": 15.00,
+      "image": "/images/funfetti.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 15,
+      "name": "Raspberry Delight",
+      "description": "Raspberry cake with cream cheese frosting.",
+      "price": 19.50,
+      "image": "/images/raspberry_delight.jpg",
+      "inStock": true,
+      "city": "Bangalore"
+    },
+    {
+      "id": 16,
+      "name": "Hazelnut Praline",
+      "description": "Chocolate and hazelnut praline cake.",
+      "price": 22.00,
+      "image": "/images/hazelnut_praline.jpg",
+      "inStock": false,
+      "city": "Delhi"
+    },
+    {
+      "id": 17,
+      "name": "Coconut Paradise",
+      "description": "Coconut cake with coconut cream.",
+      "price": 18.00,
+      "image": "/images/coconut_paradise.jpg",
+      "inStock": true,
+      "city": "Mumbai"
+    },
+    {
+      "id": 18,
+      "name": "Sacher Torte",
+      "description": "Austrian chocolate cake with apricot jam.",
+      "price": 26.00,
+      "image": "/images/sacher_torte.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    },
+    {
+      "id": 19,
+      "name": "Matcha Green Tea",
+      "description": "Japanese matcha-flavored cake.",
+      "price": 21.50,
+      "image": "/images/matcha_green_tea.jpg",
+      "inStock": true,
+      "city": "Bangalore"
+    },
+    {
+      "id": 20,
+      "name": "Peanut Butter Fudge",
+      "description": "Chocolate cake with peanut butter fudge frosting.",
+      "price": 23.50,
+      "image": "/images/peanut_butter_fudge.jpg",
+      "inStock": true,
+      "city": "Delhi"
+    }
+  ]
+}

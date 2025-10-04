@@ -1,0 +1,347 @@
+[
+  {
+    "id": "product1",
+    "name": "Welcome Baby Girl Chocolate Bento Cake",
+    "price": "₹899",
+    "limitedPrice": "₹599",
+    "offer": "33% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com/images/pr/l/v20250905151736/welcome-baby-girl-chocolate-bento-cake_1.jpg"
+  },
+  {
+    "id": "product2",
+    "name": "Tiny Tummies Truffle Cake Delight",
+    "price": "₹749",
+    "limitedPrice": "₹499",
+    "offer": "20% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com/images/pr/l/v20250719125759/tiny-tummies-truffle-cake-delight-500-g_1.jpg"
+  },
+  {
+    "id": "product3",
+    "name": "Choco Truffle Birthday Cake",
+    "price": "₹699",
+    "limitedPrice": "₹659",
+    "offer": "5% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com/images/pr/l/v20250701155846/choco-truffle-birthday-cake_1.jpg"
+  },
+  {
+    "id": "product4",
+    "name": "Vanilla Birthday Celebration Cake",
+    "price": "₹799",
+    "limitedPrice": "₹699",
+    "offer": "12% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com/images/pr/l/v20250801152941/vanilla-birthday-celebration-cake_1.jpg"
+  },
+  {
+    "id": "product5",
+    "name": "Fruit Overload Half Kg Cake",
+    "price": "₹849",
+    "limitedPrice": "₹749",
+    "offer": "10% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com/images/pr/l/v20241007112046/fruit-overload-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product6",
+    "name": "Rainbow Delight Pineapple Birthday Cake",
+    "price": "₹999",
+    "limitedPrice": "₹849",
+    "offer": "15% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com/images/pr/l/v20250829114918/rainbow-delight-pineapple-birthday-cake_1.jpg"
+  },
+  {
+    "id": "product7",
+    "name": "Angel Rose Black Forest Bliss Cake",
+    "price": "₹1099",
+    "limitedPrice": "₹899",
+    "offer": "18% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com/images/pr/l/v20240827183836/angelic-rose-bouquet-n-black-forest-birthday-bliss_1.jpg"
+  },
+  {
+    "id": "product8",
+    "name": "Decorated Chocolate Truffle Half Kg Cake",
+    "price": "₹849",
+    "limitedPrice": "₹749",
+    "offer": "12% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com/images/pr/l/v20240829111259/decorated-chocolate-truffle-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product9",
+    "name": "Rose Paradise Chocolate Cake Half Kg",
+    "price": "₹899",
+    "limitedPrice": "₹599",
+    "offer": "33% OFF",
+    "rating": "4.5 ★",
+    "bestSeller": true,
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20241007112108/rose-paradise-chocolate-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product10",
+    "name": "Decadent Drizzle Chocolate Fondant Cake",
+    "price": "₹2199",
+    "limitedPrice": "₹1999",
+    "offer": "12% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250312160454/decadent-drizzle-chocolate-fondant-cake_1.jpg"
+  },
+  {
+    "id": "product11",
+    "name": "Black Forest Bento Birthday Cake",
+    "price": "₹749",
+    "limitedPrice": "₹475",
+    "offer": "37% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250901121003/black-forest-bento-birthday-cake_1.jpg"
+  },
+  {
+    "id": "product12",
+    "name": "Swirl Candle Red Velvet Cream Delight Cake",
+    "price": "₹1199",
+    "limitedPrice": "₹899",
+    "offer": "25% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com/images/pr/l/v20250901121002/swirl-candle-red-velvet-cream-delight_4.jpg"
+  },
+  {
+    "id": "product13",
+    "name": "Velvety Chocolate Truffle Cake Half Kg",
+    "price": "₹649",
+    "limitedPrice": "₹549",
+    "offer": "15% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20240909174718/velvety-chocolate-truffle-cakes-half-kg_1.jpg"
+  },
+  {
+    "id": "product14",
+    "name": "Decadent Truffle Bliss Cake: 500 g",
+    "price": "₹849",
+    "limitedPrice": "₹849",
+    "offer": "0% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250719125701/decadent-truffle-bliss-cake-500-g_1.jpg"
+  },
+  {
+    "id": "product15",
+    "name": "Birthday Butterscotch Eggless Cake",
+    "price": "₹649",
+    "limitedPrice": "₹599",
+    "offer": "8% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20241125210301/birthday-butterscotch-eggless-cake_1.jpg"
+  },
+  {
+    "id": "product16",
+    "name": "Sweet Mischief Labubu Photo Cake",
+    "price": "₹499",
+    "limitedPrice": "₹449",
+    "offer": "10% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250628141121/sweet-mischief-labubu-photo-cake_1.jpg"
+  },
+  {
+    "id": "product17",
+    "name": "Black Forest Bento Cake 250 Gram",
+    "price": "₹699",
+    "limitedPrice": "₹399",
+    "offer": "43% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20230825151412/black-forest-bento-cake_1.jpg"
+  },
+  {
+    "id": "product18",
+    "name": "Butterscotch Bliss Cream Cake",
+    "price": "₹999",
+    "limitedPrice": "₹675",
+    "offer": "32% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250627175226/butterscotch-bliss-cream-cake-1_1.jpg"
+  },
+  {
+    "id": "product19",
+    "name": "Golden Bloom Butterscotch Cream Delight Bento",
+    "price": "₹825",
+    "limitedPrice": "₹525",
+    "offer": "36% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250829114940/golden-bloom-butterscotch-cream-delight-bento_1.jpg"
+  },
+  {
+    "id": "product20",
+    "name": "Enchanting Orchid Bouquet & Truffle Cake",
+    "price": "₹1299",
+    "limitedPrice": "₹999",
+    "offer": "23% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250519213016/enchanting-orchid-bouquet-n-truffle-cake_1.jpg"
+  },
+  {
+    "id": "product21",
+    "name": "Welcome Baby Boy Chocolate Cake: 500 g",
+    "price": "₹1199",
+    "limitedPrice": "₹899",
+    "offer": "12% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250905151732/welcome-baby-boy-chocolate-cake-500-g_1.jpg"
+  },
+  {
+    "id": "product22",
+    "name": "Ghibli-Inspired Pineapple Photo Cake - 500g",
+    "price": "₹1099",
+    "limitedPrice": "₹1099",
+    "offer": "0% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250410150656/ghibli-inspired-pineapple-photo-cake-500g_1.jpg"
+  },
+  {
+    "id": "product23",
+    "name": "Just a Girl’s Golden Glow Cake: 250 g",
+    "price": "₹799",
+    "limitedPrice": "₹449",
+    "offer": "44% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250801152948/just-a-girls-golden-glow-cake-250g_1.jpg"
+  },
+  {
+    "id": "product24",
+    "name": "Choco Truffle Cake",
+    "price": "₹769",
+    "limitedPrice": "₹519",
+    "offer": "33% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250723150158/choco-truffle-cake_1.jpg"
+  },
+  {
+    "id": "product25",
+    "name": "Chocolate Truffle Delicious Cake Half kg Eggless",
+    "price": "₹899",
+    "limitedPrice": "₹599",
+    "offer": "33% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250519212928/chocolate-truffle-cream-cake-half-kg-eggless_1.jpg"
+  },
+  {
+    "id": "product26",
+    "name": "Red Velvet and Oreo Jar Treats",
+    "price": "₹999",
+    "limitedPrice": "₹699",
+    "offer": "30% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250901120954/red-velvet-and-oreo-jar-treats_1.jpg"
+  },
+  {
+    "id": "product27",
+    "name": "Rich Coffee Cream Cake Half Kg",
+    "price": "₹999",
+    "limitedPrice": "₹699",
+    "offer": "30% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20201019160424/rich-coffee-cream-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product28",
+    "name": "Velvety Chocolate Truffle Cake- 500 Gm",
+    "price": "₹999",
+    "limitedPrice": "₹599",
+    "offer": "30% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20240429172855/velvety-chocolate-truffle-cake-500-gm_1.jpg"
+  },
+  {
+    "id": "product29",
+    "name": "Birthday Bliss Vanilla Dream Cake- Half Kg",
+    "price": "₹949",
+    "limitedPrice": "₹649",
+    "offer": "32% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20240419180748/birthday-bliss-vanilla-dream-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product30",
+    "name": "Dates & Walnuts Mixed Dry Cake 500gms",
+    "price": "₹1449",
+    "limitedPrice": "₹849",
+    "offer": "26% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20241008113900/dates-walnuts-mixed-dry-cake-500gms_1.jpg"
+  },
+  {
+    "id": "product31",
+    "name": "Chocolate Caramel Fudge Cake Half Kg Eggless",
+    "price": "₹925",
+    "limitedPrice": "₹625",
+    "offer": "12% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20241007112028/chocolate-caramel-fudge-cake-half-kg-eggless_1.jpg"
+  },
+  {
+    "id": "product32",
+    "name": "Birthday Black Forest Eggless Cake",
+    "price": "₹649",
+    "limitedPrice": "₹649",
+    "offer": "0% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250612185121/birthday-black-forest-eggless-cake_1.jpg"
+  },
+  {
+    "id": "product33",
+    "name": "KitKat Fantasy Truffle Cake",
+    "price": "₹1049",
+    "limitedPrice": "₹949",
+    "offer": "10% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250312160434/kitkat-fantasy-truffle-cake_1.jpg"
+  },
+  {
+    "id": "product34",
+    "name": "Azure Symphony Bouquet & Bento Cake",
+    "price": "₹1499",
+    "limitedPrice": "₹1099",
+    "offer": "20% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20240618162103/azure-symphony-bouquet-n-bento-cake_1.jpg"
+  },
+  {
+    "id": "product35",
+    "name": "White Chocolate Strawberry Delight Cake",
+    "price": "₹799",
+    "limitedPrice": "₹794",
+    "offer": "6% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20250312160518/white-chocolate-strawberry-delight-cake_1.jpg"
+  },
+  {
+    "id": "product36",
+    "name": "Butterscotch Crunch Cake- Half Kg",
+    "price": "₹949",
+    "limitedPrice": "₹649",
+    "offer": "32% OFF",
+    "earliestDelivery": "Today",
+    "image": "https://www.fnp.com//images/pr/l/v20240419180752/butterscotch-crunch-cake-half-kg_1.jpg"
+  },
+  {
+    "id": "product37",
+    "name": "Serenade of Roses and Truffle Symphony",
+    "price": "₹999",
+    "limitedPrice": "₹699",
+    "offer": "30% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com//images/pr/l/v20240618162109/serenade-of-roses-and-truffle-symphony_1.jpg"
+  },
+  {
+    "id": "product38",
+    "name": "Birthday Pineapple Cake Half Kg",
+    "price": "₹1079",
+    "limitedPrice": "₹999",
+    "offer": "7% OFF",
+    "earliestDelivery": "Tomorrow",
+    "image": "https://www.fnp.com//images/pr/l/v20250122212634/birthday-pineapple-cake-half-kg_1.jpg"
+  }
+]
+
